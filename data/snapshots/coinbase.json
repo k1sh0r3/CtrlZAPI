@@ -1,14 +1,14 @@
 {
   "id": "coinbase",
   "name": "Coinbase",
-  "fetchedAt": "2026-11-28T15:10:27.505Z",
+  "fetchedAt": "2026-11-29T15:12:53.901Z",
   "endpoints": {
     "/v2/prices/BTC-USD/spot": {
       "label": "Spot price",
       "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-11-28T15:10:27.505Z",
+      "fetchedAt": "2026-11-29T15:12:53.900Z",
       "hash": "f2b9fab3886d8701",
       "schema": {
         "type": "object",

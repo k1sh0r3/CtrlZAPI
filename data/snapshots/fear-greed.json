@@ -1,14 +1,14 @@
 {
   "id": "fear-greed",
   "name": "Fear & Greed Index",
-  "fetchedAt": "2026-11-28T15:10:28.748Z",
+  "fetchedAt": "2026-11-29T15:12:55.127Z",
   "endpoints": {
     "/fng/": {
       "label": "Fear & Greed index",
       "url": "https://api.alternative.me/fng/",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-11-28T15:10:28.748Z",
+      "fetchedAt": "2026-11-29T15:12:55.127Z",
       "hash": "c47d1304ff97f43b",
       "schema": {
         "type": "object",
