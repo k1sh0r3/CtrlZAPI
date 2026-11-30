@@ -1,14 +1,14 @@
 {
   "id": "kraken",
   "name": "Kraken",
-  "fetchedAt": "2026-11-29T15:12:52.858Z",
+  "fetchedAt": "2026-11-30T18:34:28.438Z",
   "endpoints": {
     "/0/public/Ticker?pair=XBTUSD": {
       "label": "Get ticker information",
       "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-11-29T15:12:52.858Z",
+      "fetchedAt": "2026-11-30T18:34:28.438Z",
       "hash": "5c05949fd592188c",
       "schema": {
         "type": "object",

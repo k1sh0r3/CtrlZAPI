@@ -1,14 +1,14 @@
 {
   "id": "met-museum",
   "name": "Met Museum",
-  "fetchedAt": "2026-11-29T15:13:10.027Z",
+  "fetchedAt": "2026-11-30T18:34:42.390Z",
   "endpoints": {
     "/public/collection/v1/objects/436535": {
       "label": "Get an object",
       "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-11-29T15:13:10.027Z",
+      "fetchedAt": "2026-11-30T18:34:42.390Z",
       "hash": "d7a7824d65b3fc8d",
       "schema": {
         "type": "object",

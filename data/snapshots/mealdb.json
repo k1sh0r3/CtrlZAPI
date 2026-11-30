@@ -1,14 +1,14 @@
 {
   "id": "mealdb",
   "name": "TheMealDB",
-  "fetchedAt": "2026-11-29T15:13:25.133Z",
+  "fetchedAt": "2026-11-30T18:35:08.222Z",
   "endpoints": {
     "/api/json/v1/1/search.php?s=chicken": {
       "label": "Search meals",
       "url": "https://www.themealdb.com/api/json/v1/1/search.php?s=chicken",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-11-29T15:13:25.132Z",
+      "fetchedAt": "2026-11-30T18:35:08.222Z",
       "hash": "801034923edafece",
       "schema": {
         "type": "object",
