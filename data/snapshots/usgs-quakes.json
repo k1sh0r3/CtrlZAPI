@@ -1,14 +1,14 @@
 {
   "id": "usgs-quakes",
   "name": "USGS Earthquakes",
-  "fetchedAt": "2026-12-02T01:27:04.877Z",
+  "fetchedAt": "2026-12-03T06:27:37.839Z",
   "endpoints": {
     "/fdsnws/event/1/query?format=geojson&limit=5&orderby=time": {
       "label": "Recent earthquakes",
       "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=5&orderby=time",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-02T01:27:04.877Z",
+      "fetchedAt": "2026-12-03T06:27:37.839Z",
       "hash": "0ba947f1cd9bef37",
       "schema": {
         "type": "object",

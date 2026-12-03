@@ -1,21 +1,27 @@
 {
   "id": "universities",
   "name": "Hipolabs Universities",
-  "fetchedAt": "2026-12-02T01:27:48.748Z",
+  "fetchedAt": "2026-12-03T06:28:12.508Z",
   "endpoints": {
     "/search?name=middle": {
       "label": "Search universities",
       "url": "http://universities.hipolabs.com/search?name=middle",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-02T01:27:48.748Z",
-      "hash": "bdaaa0e8d967d395",
+      "fetchedAt": "2026-12-03T06:28:12.507Z",
+      "hash": "13756cdbfbe7c540",
       "schema": {
         "type": "array",
         "items": {
           "type": "object",
           "fields": {
-            "alpha_two_code": {
+            "name": {
+              "type": "string"
+            },
+            "state-province": {
+              "type": "null|null|string"
+            },
+            "country": {
               "type": "string"
             },
             "domains": {
@@ -24,19 +30,13 @@
                 "type": "string"
               }
             },
-            "country": {
-              "type": "string"
-            },
             "web_pages": {
               "type": "array",
               "items": {
                 "type": "string"
               }
             },
-            "state-province": {
-              "type": "null|null|null|null|null|null|null|null|null|string"
-            },
-            "name": {
+            "alpha_two_code": {
               "type": "string"
             }
           }
