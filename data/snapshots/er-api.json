@@ -1,14 +1,14 @@
 {
   "id": "er-api",
   "name": "ExchangeRate-API",
-  "fetchedAt": "2026-12-04T14:27:01.535Z",
+  "fetchedAt": "2026-12-05T15:18:08.487Z",
   "endpoints": {
     "/v6/latest/USD": {
       "label": "Latest rates",
       "url": "https://open.er-api.com/v6/latest/USD",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-04T14:27:01.535Z",
+      "fetchedAt": "2026-12-05T15:18:08.486Z",
       "hash": "b2051501b4d8ce47",
       "schema": {
         "type": "object",
