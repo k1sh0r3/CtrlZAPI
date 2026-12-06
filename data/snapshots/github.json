@@ -1,14 +1,14 @@
 {
   "id": "github",
   "name": "GitHub REST API",
-  "fetchedAt": "2026-12-05T15:18:25.074Z",
+  "fetchedAt": "2026-12-06T15:21:05.680Z",
   "endpoints": {
     "/repos/octocat/Hello-World": {
       "label": "Get a repository",
       "url": "https://api.github.com/repos/octocat/Hello-World",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-05T15:18:25.073Z",
+      "fetchedAt": "2026-12-06T15:21:05.680Z",
       "hash": "b2151d426b902f44",
       "schema": {
         "type": "object",
