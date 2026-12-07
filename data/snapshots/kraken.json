@@ -1,18 +1,24 @@
 {
   "id": "kraken",
   "name": "Kraken",
-  "fetchedAt": "2026-12-06T15:20:47.444Z",
+  "fetchedAt": "2026-12-07T18:39:44.030Z",
   "endpoints": {
     "/0/public/Ticker?pair=XBTUSD": {
       "label": "Get ticker information",
       "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-06T15:20:47.444Z",
+      "fetchedAt": "2026-12-07T18:39:44.030Z",
       "hash": "5c05949fd592188c",
       "schema": {
         "type": "object",
         "fields": {
+          "error": {
+            "type": "array",
+            "items": {
+              "type": "unknown"
+            }
+          },
           "result": {
             "type": "object",
             "fields": {
@@ -72,12 +78,6 @@
                   }
                 }
               }
-            }
-          },
-          "error": {
-            "type": "array",
-            "items": {
-              "type": "unknown"
             }
           }
         }
