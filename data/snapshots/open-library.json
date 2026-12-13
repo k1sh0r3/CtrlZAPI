@@ -1,14 +1,14 @@
 {
   "id": "open-library",
   "name": "Open Library",
-  "fetchedAt": "2026-12-12T21:42:47.672Z",
+  "fetchedAt": "2026-12-13T20:59:50.793Z",
   "endpoints": {
     "/works/OL45883W.json": {
       "label": "Get a work",
       "url": "https://openlibrary.org/works/OL45883W.json",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-12T21:42:47.672Z",
+      "fetchedAt": "2026-12-13T20:59:50.793Z",
       "hash": "e9d1b623934c5326",
       "schema": {
         "type": "object",
