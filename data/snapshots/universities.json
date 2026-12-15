@@ -1,14 +1,14 @@
 {
   "id": "universities",
   "name": "Hipolabs Universities",
-  "fetchedAt": "2026-12-13T21:00:30.909Z",
+  "fetchedAt": "2026-12-15T00:49:10.438Z",
   "endpoints": {
     "/search?name=middle": {
       "label": "Search universities",
       "url": "http://universities.hipolabs.com/search?name=middle",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-13T21:00:30.909Z",
+      "fetchedAt": "2026-12-15T00:49:10.438Z",
       "hash": "6f27b74c238311e9",
       "schema": {
         "type": "array",
