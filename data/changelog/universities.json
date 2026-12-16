@@ -8,6 +8,17 @@
         {
           "op": "type_changed",
           "path": "[].state-province",
+          "detail": "null|null|null|null|null|null|null|string -> null|null|null|null|string"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "endpoint": "/search?name=middle",
+      "changes": [
+        {
+          "op": "type_changed",
+          "path": "[].state-province",
           "detail": "null|null|null|null|null|string -> null|null|null|null|null|null|null|string"
         }
       ]

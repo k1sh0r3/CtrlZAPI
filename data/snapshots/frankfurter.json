@@ -1,14 +1,14 @@
 {
   "id": "frankfurter",
   "name": "Frankfurter FX",
-  "fetchedAt": "2026-12-16T01:58:39.792Z",
+  "fetchedAt": "2026-12-16T16:47:35.182Z",
   "endpoints": {
     "/latest?from=USD": {
       "label": "Latest FX rates",
       "url": "https://api.frankfurter.app/latest?from=USD",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-16T01:58:39.792Z",
+      "fetchedAt": "2026-12-16T16:47:35.182Z",
       "hash": "d669bece0e945bf3",
       "schema": {
         "type": "object",
