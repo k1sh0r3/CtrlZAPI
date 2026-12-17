@@ -1,14 +1,14 @@
 {
   "id": "rest-countries",
   "name": "REST Countries",
-  "fetchedAt": "2026-12-16T16:47:37.806Z",
+  "fetchedAt": "2026-12-17T12:31:43.142Z",
   "endpoints": {
     "/v3.1/alpha/usa": {
       "label": "Get country by code",
       "url": "https://restcountries.com/v3.1/alpha/usa",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-16T16:47:37.806Z",
+      "fetchedAt": "2026-12-17T12:31:43.142Z",
       "hash": "be8ca806576d014d",
       "schema": {
         "type": "object",
