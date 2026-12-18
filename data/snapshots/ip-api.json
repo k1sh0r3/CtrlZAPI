@@ -1,14 +1,14 @@
 {
   "id": "ip-api",
   "name": "IP-API",
-  "fetchedAt": "2026-12-17T12:31:46.261Z",
+  "fetchedAt": "2026-12-18T12:06:52.944Z",
   "endpoints": {
     "/json/8.8.8.8": {
       "label": "Geolocate IP",
       "url": "http://ip-api.com/json/8.8.8.8",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-17T12:31:46.261Z",
+      "fetchedAt": "2026-12-18T12:06:52.944Z",
       "hash": "e48d226ff0ecd7ce",
       "schema": {
         "type": "object",
