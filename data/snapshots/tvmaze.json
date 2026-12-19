@@ -1,14 +1,14 @@
 {
   "id": "tvmaze",
   "name": "TVMaze",
-  "fetchedAt": "2026-12-18T12:07:11.241Z",
+  "fetchedAt": "2026-12-19T11:36:14.613Z",
   "endpoints": {
     "/shows/1": {
       "label": "Get a show",
       "url": "https://api.tvmaze.com/shows/1",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-18T12:07:11.241Z",
+      "fetchedAt": "2026-12-19T11:36:14.613Z",
       "hash": "fbe631d59e8f6379",
       "schema": {
         "type": "object",

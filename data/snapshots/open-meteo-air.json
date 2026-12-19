@@ -1,14 +1,14 @@
 {
   "id": "open-meteo-air",
   "name": "Open-Meteo Air Quality",
-  "fetchedAt": "2026-12-18T12:06:38.138Z",
+  "fetchedAt": "2026-12-19T11:35:42.390Z",
   "endpoints": {
     "/v1/air-quality?latitude=52.52&longitude=13.41&current=us_aqi": {
       "label": "Current air quality",
       "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=52.52&longitude=13.41&current=us_aqi",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-18T12:06:38.138Z",
+      "fetchedAt": "2026-12-19T11:35:42.390Z",
       "hash": "fa15835f20c247e8",
       "schema": {
         "type": "object",
