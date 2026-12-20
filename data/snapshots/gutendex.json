@@ -1,14 +1,14 @@
 {
   "id": "gutendex",
   "name": "Gutendex",
-  "fetchedAt": "2026-12-19T11:35:59.288Z",
+  "fetchedAt": "2026-12-20T11:44:13.488Z",
   "endpoints": {
     "/books/?ids=1342": {
       "label": "Get a book",
       "url": "https://gutendex.com/books/?ids=1342",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-19T11:35:59.288Z",
+      "fetchedAt": "2026-12-20T11:44:13.488Z",
       "hash": "283d30a0ffd3098a",
       "schema": {
         "type": "object",
