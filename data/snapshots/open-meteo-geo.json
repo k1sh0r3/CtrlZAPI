@@ -1,14 +1,14 @@
 {
   "id": "open-meteo-geo",
   "name": "Open-Meteo Geocoding",
-  "fetchedAt": "2026-12-21T14:28:24.772Z",
+  "fetchedAt": "2026-12-22T13:37:01.278Z",
   "endpoints": {
     "/v1/search?name=Berlin&count=1": {
       "label": "Geocode a place",
       "url": "https://geocoding-api.open-meteo.com/v1/search?name=Berlin&count=1",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-21T14:28:24.772Z",
+      "fetchedAt": "2026-12-22T13:37:01.277Z",
       "hash": "65661c04d8d40553",
       "schema": {
         "type": "object",
