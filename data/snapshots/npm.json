@@ -1,14 +1,14 @@
 {
   "id": "npm",
   "name": "npm Registry",
-  "fetchedAt": "2026-12-22T13:37:21.787Z",
+  "fetchedAt": "2026-12-23T13:14:29.228Z",
   "endpoints": {
     "/express/latest": {
       "label": "Get package version",
       "url": "https://registry.npmjs.org/express/latest",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-22T13:37:21.786Z",
+      "fetchedAt": "2026-12-23T13:14:29.228Z",
       "hash": "b069b9b73990edec",
       "schema": {
         "type": "object",

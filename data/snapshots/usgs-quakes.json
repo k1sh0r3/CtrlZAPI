@@ -1,15 +1,15 @@
 {
   "id": "usgs-quakes",
   "name": "USGS Earthquakes",
-  "fetchedAt": "2026-12-22T13:37:02.495Z",
+  "fetchedAt": "2026-12-23T13:13:55.082Z",
   "endpoints": {
     "/fdsnws/event/1/query?format=geojson&limit=5&orderby=time": {
       "label": "Recent earthquakes",
       "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=5&orderby=time",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-22T13:37:02.495Z",
-      "hash": "0ba947f1cd9bef37",
+      "fetchedAt": "2026-12-23T13:13:55.082Z",
+      "hash": "55cbaaeab58b4c0d",
       "schema": {
         "type": "object",
         "fields": {
@@ -75,10 +75,10 @@
                       "type": "string"
                     },
                     "felt": {
-                      "type": "null"
+                      "type": "null|null|number"
                     },
                     "cdi": {
-                      "type": "null"
+                      "type": "null|null|number"
                     },
                     "mmi": {
                       "type": "null"
