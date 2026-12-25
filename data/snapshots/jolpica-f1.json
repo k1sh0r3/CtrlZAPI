@@ -1,14 +1,14 @@
 {
   "id": "jolpica-f1",
   "name": "Jolpica F1",
-  "fetchedAt": "2026-12-24T13:24:41.924Z",
+  "fetchedAt": "2026-12-25T13:12:35.767Z",
   "endpoints": {
     "/ergast/f1/current/driverStandings/": {
       "label": "Driver standings",
       "url": "https://api.jolpi.ca/ergast/f1/current/driverStandings/",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-24T13:24:41.923Z",
+      "fetchedAt": "2026-12-25T13:12:35.766Z",
       "hash": "f10dcc08e34f2109",
       "schema": {
         "type": "object",
