@@ -1,14 +1,14 @@
 {
   "id": "art-institute",
   "name": "Art Institute of Chicago",
-  "fetchedAt": "2026-12-25T13:12:18.745Z",
+  "fetchedAt": "2026-12-26T12:34:23.201Z",
   "endpoints": {
     "/api/v1/artworks/129884": {
       "label": "Get an artwork",
       "url": "https://api.artic.edu/api/v1/artworks/129884",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-25T13:12:18.745Z",
+      "fetchedAt": "2026-12-26T12:34:23.201Z",
       "hash": "13b9fc4cd05e4844",
       "schema": {
         "type": "object",

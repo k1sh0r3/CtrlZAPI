@@ -1,14 +1,14 @@
 {
   "id": "open-notify-iss",
   "name": "Open Notify (ISS)",
-  "fetchedAt": "2026-12-25T13:12:27.985Z",
+  "fetchedAt": "2026-12-26T12:34:31.697Z",
   "endpoints": {
     "/iss-now.json": {
       "label": "ISS position",
       "url": "http://api.open-notify.org/iss-now.json",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-25T13:12:27.985Z",
+      "fetchedAt": "2026-12-26T12:34:31.697Z",
       "hash": "619e237e6fd3e3e0",
       "schema": {
         "type": "object",
@@ -16,19 +16,19 @@
           "message": {
             "type": "string"
           },
-          "timestamp": {
-            "type": "number"
-          },
           "iss_position": {
             "type": "object",
             "fields": {
-              "latitude": {
+              "longitude": {
                 "type": "string"
               },
-              "longitude": {
+              "latitude": {
                 "type": "string"
               }
             }
+          },
+          "timestamp": {
+            "type": "number"
           }
         }
       }
