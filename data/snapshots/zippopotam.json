@@ -1,14 +1,14 @@
 {
   "id": "zippopotam",
   "name": "Zippopotam",
-  "fetchedAt": "2026-12-26T12:34:16.010Z",
+  "fetchedAt": "2026-12-27T12:46:25.716Z",
   "endpoints": {
     "/us/90210": {
       "label": "Lookup zip code",
       "url": "https://api.zippopotam.us/us/90210",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-26T12:34:16.010Z",
+      "fetchedAt": "2026-12-27T12:46:25.716Z",
       "hash": "6daa581e326150f6",
       "schema": {
         "type": "object",
