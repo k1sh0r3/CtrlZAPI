@@ -1,14 +1,14 @@
 {
   "id": "open-notify-astros",
   "name": "Open Notify (Astronauts)",
-  "fetchedAt": "2026-12-28T15:45:40.612Z",
+  "fetchedAt": "2026-12-29T14:40:25.964Z",
   "endpoints": {
     "/astros.json": {
       "label": "Astronauts in space",
       "url": "http://api.open-notify.org/astros.json",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-28T15:45:40.612Z",
+      "fetchedAt": "2026-12-29T14:40:25.964Z",
       "hash": "7721c970d02d4428",
       "schema": {
         "type": "object",

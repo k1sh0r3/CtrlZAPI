@@ -1,14 +1,14 @@
 {
   "id": "remotive",
   "name": "Remotive",
-  "fetchedAt": "2026-12-28T15:45:50.288Z",
+  "fetchedAt": "2026-12-29T14:40:34.570Z",
   "endpoints": {
     "/api/remote-jobs?limit=1": {
       "label": "Remote jobs",
       "url": "https://remotive.com/api/remote-jobs?limit=1",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-28T15:45:50.288Z",
+      "fetchedAt": "2026-12-29T14:40:34.570Z",
       "hash": "7a2691317a3bf9c5",
       "schema": {
         "type": "object",

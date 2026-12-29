@@ -1,14 +1,14 @@
 {
   "id": "cocktaildb",
   "name": "TheCocktailDB",
-  "fetchedAt": "2026-12-28T15:45:46.391Z",
+  "fetchedAt": "2026-12-29T14:40:31.060Z",
   "endpoints": {
     "/api/json/v1/1/search.php?s=margarita": {
       "label": "Search cocktails",
       "url": "https://www.thecocktaildb.com/api/json/v1/1/search.php?s=margarita",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-28T15:45:46.391Z",
+      "fetchedAt": "2026-12-29T14:40:31.060Z",
       "hash": "d016d8fbe64bc515",
       "schema": {
         "type": "object",
