@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:46:28.356Z",
+  "generatedAt": "2026-12-31T13:58:54.840Z",
   "totalApis": 33,
   "apis": [
     {
@@ -7,7 +7,7 @@
       "name": "Open-Meteo",
       "category": "Weather",
       "description": "Weather forecast for a fixed location (Berlin, DE).",
-      "lastChecked": "2026-12-30T13:46:29.478Z",
+      "lastChecked": "2026-12-31T13:58:56.099Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -17,7 +17,7 @@
       "name": "Open-Meteo Air Quality",
       "category": "Weather",
       "description": "Air quality index for a fixed location (Berlin, DE).",
-      "lastChecked": "2026-12-30T13:46:30.873Z",
+      "lastChecked": "2026-12-31T13:58:57.612Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -27,7 +27,7 @@
       "name": "Open-Meteo Geocoding",
       "category": "Weather",
       "description": "Place search results for a fixed query (Berlin).",
-      "lastChecked": "2026-12-30T13:46:32.298Z",
+      "lastChecked": "2026-12-31T13:58:59.179Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -37,7 +37,7 @@
       "name": "USGS Earthquakes",
       "category": "Weather",
       "description": "Latest earthquakes from the USGS feed.",
-      "lastChecked": "2026-12-30T13:46:33.397Z",
+      "lastChecked": "2026-12-31T13:59:00.385Z",
       "lastChange": "2026-12-29",
       "changeCount": 70,
       "status": "ok"
@@ -47,7 +47,7 @@
       "name": "Sunrise-Sunset",
       "category": "Weather",
       "description": "Sunrise/sunset times for a fixed location (Berlin, DE).",
-      "lastChecked": "2026-12-30T13:46:34.440Z",
+      "lastChecked": "2026-12-31T13:59:01.552Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -57,7 +57,7 @@
       "name": "Kraken",
       "category": "Finance",
       "description": "Public crypto market ticker (XBT/USD).",
-      "lastChecked": "2026-12-30T13:46:35.465Z",
+      "lastChecked": "2026-12-31T13:59:02.607Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -67,7 +67,7 @@
       "name": "Coinbase",
       "category": "Finance",
       "description": "Spot price of BTC in USD.",
-      "lastChecked": "2026-12-30T13:46:36.492Z",
+      "lastChecked": "2026-12-31T13:59:03.675Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -77,7 +77,7 @@
       "name": "Fear & Greed Index",
       "category": "Finance",
       "description": "Crypto Fear & Greed index.",
-      "lastChecked": "2026-12-30T13:46:37.549Z",
+      "lastChecked": "2026-12-31T13:59:05.050Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -87,7 +87,7 @@
       "name": "Frankfurter FX",
       "category": "Finance",
       "description": "Foreign exchange rates against USD.",
-      "lastChecked": "2026-12-30T13:46:38.595Z",
+      "lastChecked": "2026-12-31T13:59:06.261Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -97,7 +97,7 @@
       "name": "ExchangeRate-API",
       "category": "Finance",
       "description": "Exchange rates against USD.",
-      "lastChecked": "2026-12-30T13:46:39.878Z",
+      "lastChecked": "2026-12-31T13:59:07.630Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -107,7 +107,7 @@
       "name": "REST Countries",
       "category": "Geo",
       "description": "Country data for a fixed country (USA).",
-      "lastChecked": "2026-12-30T13:46:40.948Z",
+      "lastChecked": "2026-12-31T13:59:08.827Z",
       "lastChange": "2026-11-27",
       "changeCount": 1,
       "status": "ok"
@@ -117,7 +117,7 @@
       "name": "Zippopotam",
       "category": "Geo",
       "description": "Place data for a fixed US zip code (90210).",
-      "lastChecked": "2026-12-30T13:46:41.985Z",
+      "lastChecked": "2026-12-31T13:59:10.081Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -127,7 +127,7 @@
       "name": "Nager Public Holidays",
       "category": "Geo",
       "description": "Public holidays for the US in 2026.",
-      "lastChecked": "2026-12-30T13:46:43.021Z",
+      "lastChecked": "2026-12-31T13:59:11.265Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -137,18 +137,17 @@
       "name": "IP-API",
       "category": "Geo",
       "description": "IP geolocation for a fixed IP (8.8.8.8).",
-      "lastChecked": "2026-12-30T13:46:54.516Z",
+      "lastChecked": "2026-12-31T13:59:12.353Z",
       "lastChange": null,
       "changeCount": 0,
-      "status": "error",
-      "error": "/json/8.8.8.8: fetch failed"
+      "status": "ok"
     },
     {
       "id": "open-library",
       "name": "Open Library",
       "category": "Books",
       "description": "Book/work metadata for a fixed work record.",
-      "lastChecked": "2026-12-30T13:46:55.763Z",
+      "lastChecked": "2026-12-31T13:59:13.626Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -158,17 +157,18 @@
       "name": "Gutendex",
       "category": "Books",
       "description": "Project Gutenberg ebook metadata for a fixed book.",
-      "lastChecked": "2026-12-30T13:46:56.812Z",
+      "lastChecked": "2026-12-31T13:59:29.629Z",
       "lastChange": null,
       "changeCount": 0,
-      "status": "ok"
+      "status": "error",
+      "error": "/books/?ids=1342: This operation was aborted"
     },
     {
       "id": "met-museum",
       "name": "Met Museum",
       "category": "Art",
       "description": "Collection record for a fixed Met Museum object.",
-      "lastChecked": "2026-12-30T13:46:58.126Z",
+      "lastChecked": "2026-12-31T13:59:31.031Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -178,7 +178,7 @@
       "name": "Art Institute of Chicago",
       "category": "Art",
       "description": "Artwork record for a fixed Art Institute of Chicago piece.",
-      "lastChecked": "2026-12-30T13:46:59.438Z",
+      "lastChecked": "2026-12-31T13:59:32.405Z",
       "lastChange": "2026-10-28",
       "changeCount": 2,
       "status": "ok"
@@ -188,7 +188,7 @@
       "name": "GitHub REST API",
       "category": "Dev",
       "description": "Repository metadata for a fixed public repo (octocat/Hello-World).",
-      "lastChecked": "2026-12-30T13:47:00.626Z",
+      "lastChecked": "2026-12-31T13:59:33.685Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -198,7 +198,7 @@
       "name": "npm Registry",
       "category": "Dev",
       "description": "Package metadata for a fixed npm package (express).",
-      "lastChecked": "2026-12-30T13:47:01.655Z",
+      "lastChecked": "2026-12-31T13:59:34.737Z",
       "lastChange": "2026-10-10",
       "changeCount": 3,
       "status": "ok"
@@ -208,7 +208,7 @@
       "name": "PyPI",
       "category": "Dev",
       "description": "Package metadata for a fixed PyPI package (requests).",
-      "lastChecked": "2026-12-30T13:47:02.681Z",
+      "lastChecked": "2026-12-31T13:59:35.824Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -218,7 +218,7 @@
       "name": "Hacker News",
       "category": "Dev",
       "description": "A fixed Hacker News item.",
-      "lastChecked": "2026-12-30T13:47:03.765Z",
+      "lastChecked": "2026-12-31T13:59:36.970Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -228,7 +228,7 @@
       "name": "HN Algolia API",
       "category": "Dev",
       "description": "A fixed Hacker News thread via the Algolia search API.",
-      "lastChecked": "2026-12-30T13:47:07.035Z",
+      "lastChecked": "2026-12-31T13:59:38.507Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -238,7 +238,7 @@
       "name": "Stack Exchange",
       "category": "Dev",
       "description": "Top-voted Stack Overflow question.",
-      "lastChecked": "2026-12-30T13:47:08.123Z",
+      "lastChecked": "2026-12-31T13:59:39.681Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -248,7 +248,7 @@
       "name": "Open Notify (ISS)",
       "category": "Space",
       "description": "Current position of the International Space Station.",
-      "lastChecked": "2026-12-30T13:47:09.286Z",
+      "lastChecked": "2026-12-31T13:59:40.850Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -258,7 +258,7 @@
       "name": "Open Notify (Astronauts)",
       "category": "Space",
       "description": "People currently in space.",
-      "lastChecked": "2026-12-30T13:47:10.355Z",
+      "lastChecked": "2026-12-31T13:59:41.893Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -268,7 +268,7 @@
       "name": "Jikan (MyAnimeList)",
       "category": "Media",
       "description": "A fixed anime entry (Cowboy Bebop).",
-      "lastChecked": "2026-12-30T13:47:11.619Z",
+      "lastChecked": "2026-12-31T13:59:43.484Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "error",
@@ -279,7 +279,7 @@
       "name": "TVMaze",
       "category": "Media",
       "description": "A fixed TV show.",
-      "lastChecked": "2026-12-30T13:47:12.941Z",
+      "lastChecked": "2026-12-31T13:59:44.932Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -289,7 +289,7 @@
       "name": "TheMealDB",
       "category": "Food",
       "description": "Meal search for a fixed query (chicken).",
-      "lastChecked": "2026-12-30T13:47:14.088Z",
+      "lastChecked": "2026-12-31T13:59:46.372Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -299,7 +299,7 @@
       "name": "TheCocktailDB",
       "category": "Food",
       "description": "Cocktail search for a fixed query (margarita).",
-      "lastChecked": "2026-12-30T13:47:15.299Z",
+      "lastChecked": "2026-12-31T13:59:47.587Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -309,7 +309,7 @@
       "name": "Jolpica F1",
       "category": "Sports",
       "description": "Current F1 driver standings.",
-      "lastChecked": "2026-12-30T13:47:16.598Z",
+      "lastChecked": "2026-12-31T13:59:49.028Z",
       "lastChange": null,
       "changeCount": 0,
       "status": "ok"
@@ -319,7 +319,7 @@
       "name": "Hipolabs Universities",
       "category": "Reference",
       "description": "University search for a fixed query.",
-      "lastChecked": "2026-12-30T13:47:17.783Z",
+      "lastChecked": "2026-12-31T13:59:50.231Z",
       "lastChange": "2026-12-23",
       "changeCount": 29,
       "status": "ok"
@@ -329,7 +329,7 @@
       "name": "Remotive",
       "category": "Jobs",
       "description": "Remote job listings (one result).",
-      "lastChecked": "2026-12-30T13:47:18.831Z",
+      "lastChecked": "2026-12-31T13:59:51.301Z",
       "lastChange": "2026-10-09",
       "changeCount": 4,
       "status": "ok"
