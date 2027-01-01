@@ -1,15 +1,15 @@
 {
   "id": "jolpica-f1",
   "name": "Jolpica F1",
-  "fetchedAt": "2026-12-31T13:59:49.027Z",
+  "fetchedAt": "2027-01-01T14:38:25.052Z",
   "endpoints": {
     "/ergast/f1/current/driverStandings/": {
       "label": "Driver standings",
       "url": "https://api.jolpi.ca/ergast/f1/current/driverStandings/",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-31T13:59:49.027Z",
-      "hash": "f10dcc08e34f2109",
+      "fetchedAt": "2027-01-01T14:38:25.052Z",
+      "hash": "92c5636174744876",
       "schema": {
         "type": "object",
         "fields": {
@@ -41,89 +41,12 @@
                     "type": "string"
                   },
                   "round": {
-                    "type": "string"
+                    "type": "null"
                   },
                   "StandingsLists": {
                     "type": "array",
                     "items": {
-                      "type": "object",
-                      "fields": {
-                        "season": {
-                          "type": "string"
-                        },
-                        "round": {
-                          "type": "string"
-                        },
-                        "DriverStandings": {
-                          "type": "array",
-                          "items": {
-                            "type": "object",
-                            "fields": {
-                              "position": {
-                                "type": "string"
-                              },
-                              "positionText": {
-                                "type": "string"
-                              },
-                              "points": {
-                                "type": "string"
-                              },
-                              "wins": {
-                                "type": "string"
-                              },
-                              "Driver": {
-                                "type": "object",
-                                "fields": {
-                                  "driverId": {
-                                    "type": "string"
-                                  },
-                                  "permanentNumber": {
-                                    "type": "string"
-                                  },
-                                  "code": {
-                                    "type": "string"
-                                  },
-                                  "url": {
-                                    "type": "string"
-                                  },
-                                  "givenName": {
-                                    "type": "string"
-                                  },
-                                  "familyName": {
-                                    "type": "string"
-                                  },
-                                  "dateOfBirth": {
-                                    "type": "string"
-                                  },
-                                  "nationality": {
-                                    "type": "string"
-                                  }
-                                }
-                              },
-                              "Constructors": {
-                                "type": "array",
-                                "items": {
-                                  "type": "object",
-                                  "fields": {
-                                    "constructorId": {
-                                      "type": "string"
-                                    },
-                                    "url": {
-                                      "type": "string"
-                                    },
-                                    "name": {
-                                      "type": "string"
-                                    },
-                                    "nationality": {
-                                      "type": "string"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          }
-                        }
-                      }
+                      "type": "unknown"
                     }
                   }
                 }

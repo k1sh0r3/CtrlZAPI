@@ -1,4 +1,21 @@
 {
   "id": "jolpica-f1",
-  "entries": []
+  "entries": [
+    {
+      "date": "2027-01-01",
+      "endpoint": "/ergast/f1/current/driverStandings/",
+      "changes": [
+        {
+          "op": "type_changed",
+          "path": "MRData.StandingsTable.StandingsLists[]",
+          "detail": "object -> unknown"
+        },
+        {
+          "op": "type_changed",
+          "path": "MRData.StandingsTable.round",
+          "detail": "string -> null"
+        }
+      ]
+    }
+  ]
 }

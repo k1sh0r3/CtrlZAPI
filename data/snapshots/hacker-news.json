@@ -1,14 +1,14 @@
 {
   "id": "hacker-news",
   "name": "Hacker News",
-  "fetchedAt": "2026-12-31T13:59:36.969Z",
+  "fetchedAt": "2027-01-01T14:38:12.445Z",
   "endpoints": {
     "/v0/item/8863.json": {
       "label": "Get an item",
       "url": "https://hacker-news.firebaseio.com/v0/item/8863.json",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-31T13:59:36.969Z",
+      "fetchedAt": "2027-01-01T14:38:12.445Z",
       "hash": "e64b73c793255b8f",
       "schema": {
         "type": "object",
