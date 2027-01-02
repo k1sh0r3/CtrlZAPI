@@ -1,14 +1,14 @@
 {
   "id": "nager-holidays",
   "name": "Nager Public Holidays",
-  "fetchedAt": "2027-01-01T14:37:59.590Z",
+  "fetchedAt": "2027-01-02T13:09:59.299Z",
   "endpoints": {
     "/api/v3/publicholidays/2026/US": {
       "label": "Public holidays",
       "url": "https://date.nager.at/api/v3/publicholidays/2026/US",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2027-01-01T14:37:59.590Z",
+      "fetchedAt": "2027-01-02T13:09:59.299Z",
       "hash": "d8467fb996d99f6b",
       "schema": {
         "type": "array",

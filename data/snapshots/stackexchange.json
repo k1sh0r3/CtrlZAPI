@@ -1,14 +1,14 @@
 {
   "id": "stackexchange",
   "name": "Stack Exchange",
-  "fetchedAt": "2027-01-01T14:38:16.318Z",
+  "fetchedAt": "2027-01-02T13:10:16.921Z",
   "endpoints": {
     "/2.3/questions?site=stackoverflow&order=desc&sort=votes&pagesize=1": {
       "label": "Top voted question",
       "url": "https://api.stackexchange.com/2.3/questions?site=stackoverflow&order=desc&sort=votes&pagesize=1",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2027-01-01T14:38:16.318Z",
+      "fetchedAt": "2027-01-02T13:10:16.921Z",
       "hash": "3cd06e85557d9f37",
       "schema": {
         "type": "object",

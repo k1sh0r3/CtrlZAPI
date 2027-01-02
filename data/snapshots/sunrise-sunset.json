@@ -1,14 +1,14 @@
 {
   "id": "sunrise-sunset",
   "name": "Sunrise-Sunset",
-  "fetchedAt": "2027-01-01T14:37:50.015Z",
+  "fetchedAt": "2027-01-02T13:09:49.938Z",
   "endpoints": {
     "/json?lat=52.52&lng=13.41&formatted=0": {
       "label": "Sun times",
       "url": "https://api.sunrise-sunset.org/json?lat=52.52&lng=13.41&formatted=0",
       "status": "ok",
       "httpStatus": 200,
-      "fetchedAt": "2027-01-01T14:37:50.015Z",
+      "fetchedAt": "2027-01-02T13:09:49.938Z",
       "hash": "8b914e6a0214b3e1",
       "schema": {
         "type": "object",
